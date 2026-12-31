@@ -1,2 +1,2 @@
 ;; Generated package description from altcaps.el  -*- no-byte-compile: t; lexical-binding:t -*-
-(define-package "altcaps" "1.3.0.0.20261016.8" "Apply alternating letter casing to convey sarcasm or mockery" '((emacs "27.1")) :commit "d5771830e4f02190218fbe90a3a1c80f4e227d70" :authors '(("Protesilaos" . "info@protesilaos.com")) :maintainer '("Protesilaos" . "info@protesilaos.com") :url "https://github.com/protesilaos/altcaps")
+(define-package "altcaps" "1.3.0.0.20261230.10" "Apply alternating letter casing to convey sarcasm or mockery" '((emacs "27.1")) :commit "ff56ab96f41d7c3c892fc0d8f0a37a5f7b399649" :authors '(("Protesilaos" . "info@protesilaos.com")) :maintainer '("Protesilaos" . "info@protesilaos.com") :url "https://github.com/protesilaos/altcaps")
